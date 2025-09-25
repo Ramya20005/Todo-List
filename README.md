@@ -18,8 +18,6 @@ A simple and modern Todo List web application built with HTML, CSS, and JavaScri
 ## Deploying to GitHub Pages
 1. Push this folder to a GitHub repository.
 2. Go to the repository settings on GitHub.
-3. Enable GitHub Pages and select the `main` branch (or `master`).
-4. Your Todo List app will be live at `https://your-username.github.io/your-repo-name/`.
 
 ## Screenshots
 <img width="642" height="683" alt="image" src="https://github.com/user-attachments/assets/b50cd468-43dd-4f70-b00f-31ac1cad9817" />
