@@ -22,13 +22,10 @@ A simple and modern Todo List web application built with HTML, CSS, and JavaScri
 4. Your Todo List app will be live at `https://your-username.github.io/your-repo-name/`.
 
 ## Screenshots
-![Todo List App Screenshot](screenshot.png)
+<img width="642" height="683" alt="image" src="https://github.com/user-attachments/assets/b50cd468-43dd-4f70-b00f-31ac1cad9817" />
+
 
 ## Contributing
 Contributions are welcome! Feel free to open issues or submit pull requests to improve this project.
 
-## Contact
-For questions or suggestions, contact [your-email@example.com](mailto:your-email@example.com).
 
-## License
-This project is open source and free to use.
